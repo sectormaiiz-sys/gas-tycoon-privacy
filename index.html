@@ -12,12 +12,18 @@
 </head>
 <body>
   <h1>นโยบายความเป็นส่วนตัว — เกม "เถ้าแก่แก๊ส"</h1>
-  <p class="muted">มีผลตั้งแต่: 11 ธันวาคม 2026 · ผู้พัฒนา: sectormaiiz · ติดต่อ: <a href="mailto:sector.maiiz@gmail.com">sector.maiiz@gmail.com</a></p>
+  <p class="muted">มีผลตั้งแต่: 12 ธันวาคม 2026 · ผู้พัฒนา: sectormaiiz · ติดต่อ: <a href="mailto:sector.maiiz@gmail.com">sector.maiiz@gmail.com</a></p>
 
   <h2>1. ข้อมูลที่เกมเก็บ</h2>
-  <p>ตัวเกม <b>ไม่เก็บข้อมูลส่วนตัว</b> ของคุณ เช่น ชื่อจริง อีเมล หรือเบอร์โทร และไม่ต้องสมัครสมาชิกก็เล่นได้</p>
+  <p>เกมต้องสมัครบัญชีผู้เล่นก่อนเล่น บัญชีให้บริการโดย <b>Google Firebase Authentication</b> ซึ่งเก็บข้อมูลต่อไปนี้</p>
   <ul>
-    <li><b>ความคืบหน้าในเกม</b> (เงินในเกม ด่าน ไอเทม ชื่อร้านที่คุณตั้ง ฯลฯ) ถูกบันทึกไว้ <b>ในเครื่องของคุณเท่านั้น</b> ไม่ได้ส่งไปที่เซิร์ฟเวอร์ใด</li>
+    <li><b>อีเมล</b> ที่ใช้สมัคร: ใช้เข้าสู่ระบบ ยืนยันตัวตน และส่งลิงก์ยืนยันอีเมล/ตั้งรหัสผ่านใหม่</li>
+    <li><b>รหัสผ่าน</b>: เก็บแบบเข้ารหัส (hash) ผู้พัฒนาไม่เห็นรหัสผ่านของคุณ</li>
+    <li><b>รหัสผู้ใช้ (User ID)</b> และวันที่สมัคร/เข้าสู่ระบบล่าสุด ที่ Firebase สร้างให้</li>
+  </ul>
+  <p>เราไม่ใช้อีเมลของคุณเพื่อโฆษณาหรือส่งข่าวสาร และไม่เก็บชื่อจริงหรือเบอร์โทร ข้อมูลอื่นในเกม</p>
+  <ul>
+    <li><b>ความคืบหน้าในเกม</b> (เงินในเกม ด่าน ไอเทม ชื่อตัวละครและชื่อร้านที่คุณตั้ง ฯลฯ) ถูกบันทึกไว้ <b>ในเครื่องของคุณเท่านั้น</b> ไม่ได้ส่งไปที่เซิร์ฟเวอร์ใด</li>
     <li>ข้อความที่พิมพ์ในแชทในเกม เป็นการคุยกับตัวละครผู้ช่วยในเกม อยู่ในเครื่องของคุณ ไม่ได้ส่งออกไป</li>
     <li>ผู้เล่นอื่นในหน้าจัดอันดับตอนนี้เป็นผู้เล่นตัวอย่าง (บอท) ที่สร้างขึ้นในเครื่อง</li>
   </ul>
@@ -32,16 +38,18 @@
   <p>ข้อมูลนี้ใช้เพื่อแสดงโฆษณา วัดผลโฆษณา และป้องกันการโกง Google เป็นผู้ประมวลผลตาม <a href="https://policies.google.com/privacy">นโยบายความเป็นส่วนตัวของ Google</a> และ <a href="https://policies.google.com/technologies/ads">วิธีที่ Google ใช้ข้อมูลในโฆษณา</a> คุณรีเซ็ตหรือปิดการใช้รหัสโฆษณาได้ในการตั้งค่า Android (การตั้งค่า → Google → โฆษณา)</p>
 
   <h2>3. การแชร์ข้อมูล</h2>
-  <p>เราไม่ขายข้อมูลของคุณ ข้อมูลที่ส่งไปมีเพียงข้อมูลสำหรับโฆษณาที่ Google เก็บตามข้อ 2</p>
+  <p>เราไม่ขายข้อมูลของคุณ ข้อมูลที่ส่งออกจากเครื่องมีเพียงข้อมูลบัญชีที่ Google Firebase เก็บตามข้อ 1 และข้อมูลสำหรับโฆษณาที่ Google เก็บตามข้อ 2 (ข้อมูลถูกส่งแบบเข้ารหัส)</p>
 
   <h2>4. การลบข้อมูล</h2>
-  <p>ถอนการติดตั้งเกม หรือล้างข้อมูลแอปในการตั้งค่าของมือถือ ความคืบหน้าทั้งหมดจะถูกลบทันที</p>
+  <p><b>ลบบัญชีในเกม:</b> เมนู 👤 บัญชี → 🗑️ ลบบัญชี → ใส่รหัสผ่าน บัญชีและข้อมูลในเกมในเครื่องจะถูกลบทันที ไม่เก็บไว้ต่อ</p>
+  <p><b>เข้าเกมไม่ได้:</b> ขอลบบัญชีได้ที่ <a href="https://sectormaiiz-sys.github.io/gas-tycoon-privacy/delete-account.html">หน้าขอลบบัญชี</a> หรืออีเมลถึงเราจากอีเมลที่ใช้สมัคร เราจะลบภายใน 30 วัน</p>
+  <p>ความคืบหน้าในเกมลบได้ด้วยการถอนการติดตั้งเกม หรือล้างข้อมูลแอปในการตั้งค่าของมือถือ</p>
 
   <h2>5. เด็ก</h2>
   <p>เกมนี้ออกแบบสำหรับผู้เล่นอายุ 13 ปีขึ้นไป ไม่ได้ตั้งใจเก็บข้อมูลจากเด็กอายุต่ำกว่า 13 ปี</p>
 
   <h2>6. การเปลี่ยนแปลงนโยบาย</h2>
-  <p>ถ้าในอนาคตเกมเพิ่มระบบที่ต้องใช้ข้อมูล เช่น บัญชีผู้เล่น เซฟออนไลน์ หรือการซื้อในเกม เราจะปรับปรุงหน้านี้ก่อนเปิดใช้ และแจ้งวันที่มีผลไว้ด้านบน</p>
+  <p>ถ้าในอนาคตเกมเพิ่มระบบที่ต้องใช้ข้อมูล เช่น เซฟออนไลน์ หรือการซื้อในเกม เราจะปรับปรุงหน้านี้ก่อนเปิดใช้ และแจ้งวันที่มีผลไว้ด้านบน</p>
 
   <h2>7. ติดต่อ</h2>
   <p>มีคำถามเรื่องความเป็นส่วนตัว ติดต่อได้ที่ <a href="mailto:sector.maiiz@gmail.com">sector.maiiz@gmail.com</a></p>
@@ -49,11 +57,17 @@
   <hr>
 
   <h1>Privacy Policy — "Gas Tycoon" (เถ้าแก่แก๊ส)</h1>
-  <p class="muted">Effective: December 11, 2026 · Developer: sectormaiiz · Contact: <a href="mailto:sector.maiiz@gmail.com">sector.maiiz@gmail.com</a></p>
+  <p class="muted">Effective: December 12, 2026 · Developer: sectormaiiz · Contact: <a href="mailto:sector.maiiz@gmail.com">sector.maiiz@gmail.com</a></p>
   <h2>1. Information we collect</h2>
-  <p>The game itself <b>does not collect personal information</b> such as your name, email or phone number. No account is required.</p>
+  <p>A player account is required to play. Accounts are provided by <b>Google Firebase Authentication</b>, which stores:</p>
   <ul>
-    <li>Game progress (in-game money, stages, items, the shop name you choose) is stored <b>only on your device</b> and is not sent to any server.</li>
+    <li>Your <b>email address</b>: used to sign in, verify your account and send verification / password-reset links.</li>
+    <li>Your <b>password</b>, stored hashed; the developer cannot see it.</li>
+    <li>A <b>user ID</b> and sign-up / last sign-in dates created by Firebase.</li>
+  </ul>
+  <p>We do not use your email for ads or newsletters, and we do not collect your real name or phone number. Other game data:</p>
+  <ul>
+    <li>Game progress (in-game money, stages, items, the character and shop names you choose) is stored <b>only on your device</b> and is not sent to any server.</li>
     <li>Messages typed in the in-game chat are answered by in-game helper characters and stay on your device.</li>
     <li>Other players shown in the ranking are sample (bot) players generated on your device.</li>
   </ul>
@@ -61,13 +75,15 @@
   <p>The game shows optional rewarded ads that you choose to watch, provided by Google AdMob. When ads are shown, Google may collect and use: the device advertising ID; device and network information (model, language, IP address, approximate location from IP); ad interactions (views, taps) and ad diagnostics.</p>
   <p>This is used to serve and measure ads and to prevent fraud, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads">how Google uses information from ads</a>. You can reset or opt out of the advertising ID in Android settings (Settings → Google → Ads).</p>
   <h2>3. Sharing</h2>
-  <p>We do not sell your data. The only data shared is the ad data collected by Google described in section 2.</p>
+  <p>We do not sell your data. The only data leaving your device is the account data stored by Google Firebase (section 1) and the ad data collected by Google (section 2), sent encrypted.</p>
   <h2>4. Deleting your data</h2>
-  <p>Uninstall the game or clear the app's data in your phone settings to delete all progress.</p>
+  <p><b>In the game:</b> Account menu (👤 บัญชี) → Delete account (🗑️ ลบบัญชี) → enter your password. Your account and the game data on the device are deleted immediately; nothing is kept.</p>
+  <p><b>If you cannot open the game:</b> use the <a href="https://sectormaiiz-sys.github.io/gas-tycoon-privacy/delete-account.html">account deletion page</a> or email us from the address you signed up with; we delete it within 30 days.</p>
+  <p>Game progress can also be removed by uninstalling the game or clearing the app's data.</p>
   <h2>5. Children</h2>
   <p>The game is intended for players aged 13 and over and does not knowingly collect data from children under 13.</p>
   <h2>6. Changes</h2>
-  <p>If future versions add features that use data (accounts, cloud save or in-app purchases), this page will be updated before those features are enabled.</p>
+  <p>If future versions add features that use data (cloud save or in-app purchases), this page will be updated before those features are enabled.</p>
   <h2>7. Contact</h2>
   <p>Questions about privacy: <a href="mailto:sector.maiiz@gmail.com">sector.maiiz@gmail.com</a></p>
 </body>
