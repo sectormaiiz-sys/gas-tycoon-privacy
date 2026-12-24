@@ -20,10 +20,12 @@
     <li><b>อีเมล</b> ที่ใช้สมัคร: ใช้เข้าสู่ระบบ ยืนยันตัวตน และส่งลิงก์ยืนยันอีเมล/ตั้งรหัสผ่านใหม่</li>
     <li><b>รหัสผ่าน</b>: เก็บแบบเข้ารหัส (hash) ผู้พัฒนาไม่เห็นรหัสผ่านของคุณ</li>
     <li><b>รหัสผู้ใช้ (User ID)</b> และวันที่สมัคร/เข้าสู่ระบบล่าสุด ที่ Firebase สร้างให้</li>
+    <li><b>ชื่อและลิงก์รูปโปรไฟล์ของบัญชี Google</b>: เฉพาะเมื่อคุณเลือก "เข้าด้วย Google" ซึ่ง Google ส่งมาให้ Firebase พร้อมอีเมล ผู้เล่นคนอื่นไม่เห็นข้อมูลนี้ ถ้าไม่ต้องการ ให้สมัครด้วยอีเมลแทน</li>
   </ul>
-  <p>เราไม่ใช้อีเมลของคุณเพื่อโฆษณาหรือส่งข่าวสาร และไม่เก็บชื่อจริงหรือเบอร์โทร ข้อมูลอื่นในเกม</p>
+  <p>เราไม่ใช้อีเมลของคุณเพื่อโฆษณาหรือส่งข่าวสาร และไม่เก็บเบอร์โทร ข้อมูลอื่นในเกม</p>
   <ul>
     <li><b>ความคืบหน้าในเกม</b> (เงินในเกม ด่าน ไอเทม ชื่อตัวละครและชื่อร้านที่คุณตั้ง ฯลฯ) ถูกบันทึกไว้ในเครื่องของคุณ และเมื่อเข้าสู่ระบบแล้วจะส่งสำเนาไปเก็บที่ <b>Google Cloud Firestore</b> ผูกกับรหัสผู้ใช้ เพื่อให้เล่นต่อในเครื่องอื่นได้ (เซฟคลาวด์) ผู้เล่นคนอื่นอ่านเซฟของคุณไม่ได้ ส่วน<b>รูปโปรไฟล์ที่คุณเลือกจากเครื่องไม่ถูกส่งออกไป</b></li>
+    <li><b>ประวัติการซื้อ</b>: ถ้าคุณซื้อเพชรหรือแพ็กในเกม รหัสการซื้อจาก Google Play และยอดเติมในเกมจะอยู่ในเซฟนี้ด้วย เพื่อไม่ให้ของหายหรือได้ซ้ำ เราไม่ได้รับเลขบัตรหรือข้อมูลการชำระเงินของคุณ</li>
     <li>ข้อความที่พิมพ์ในแชทในเกม เป็นการคุยกับตัวละครผู้ช่วยในเกม อยู่ในเครื่องของคุณ ไม่ได้ส่งออกไป</li>
     <li><b>คะแนนในหน้าจัดอันดับ</b>: เมื่อเข้าสู่ระบบแล้ว เกมจะส่ง <b>ชื่อร้านที่คุณตั้ง ไอคอนรถ ด่านสูงสุด ยอดส่ง เงินสะสม และเลเวล</b> ไปเก็บที่ <b>Google Cloud Firestore</b> ผูกกับรหัสผู้ใช้ เพื่อแสดงในหน้าจัดอันดับ <b>ผู้เล่นคนอื่นจะเห็นชื่อร้านและคะแนนเหล่านี้</b> (ไม่เห็นอีเมล) ถ้ายังไม่ได้เข้าสู่ระบบหรือไม่มีอินเทอร์เน็ต หน้าจัดอันดับจะแสดงผู้เล่นตัวอย่าง (บอท) ที่สร้างขึ้นในเครื่อง</li>
   </ul>
@@ -64,10 +66,12 @@
     <li>Your <b>email address</b>: used to sign in, verify your account and send verification / password-reset links.</li>
     <li>Your <b>password</b>, stored hashed; the developer cannot see it.</li>
     <li>A <b>user ID</b> and sign-up / last sign-in dates created by Firebase.</li>
+    <li>Your <b>Google account name and profile picture link</b>, only if you choose "Sign in with Google": Google passes them to Firebase with your email. Other players cannot see them. Sign up with email instead if you prefer not to share them.</li>
   </ul>
-  <p>We do not use your email for ads or newsletters, and we do not collect your real name or phone number. Other game data:</p>
+  <p>We do not use your email for ads or newsletters, and we do not collect your phone number. Other game data:</p>
   <ul>
     <li>Game progress (in-game money, stages, items, the character and shop names you choose) is stored on your device and, once you are signed in, a copy is stored in <b>Google Cloud Firestore</b> under your user ID so you can continue on another device (cloud save). Other players cannot read your save. A <b>profile picture you pick from your device is not uploaded</b>.</li>
+    <li><b>Purchase history</b>: if you buy gems or packs, the Google Play purchase tokens and in-game top-up totals are part of this save, so items are not lost or granted twice. We never receive your card or payment details.</li>
     <li>Messages typed in the in-game chat are answered by in-game helper characters and stay on your device.</li>
     <li><b>Leaderboard scores</b>: once you are signed in, your shop name, vehicle icon, highest stage, deliveries, total earnings and level are stored in Google Cloud Firestore under your user ID and are <b>visible to other players</b> (your email is not). When you are signed out or offline, sample (bot) players generated on your device are shown instead.</li>
   </ul>
