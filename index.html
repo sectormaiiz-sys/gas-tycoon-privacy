@@ -12,7 +12,7 @@
 </head>
 <body>
   <h1>นโยบายความเป็นส่วนตัว — เกม "เถ้าแก่แก๊ส"</h1>
-  <p class="muted">มีผลตั้งแต่: 24 ธันวาคม 2026 · ผู้พัฒนา: sectormaiiz · ติดต่อ: <a href="mailto:sector.maiiz@gmail.com">sector.maiiz@gmail.com</a></p>
+  <p class="muted">มีผลตั้งแต่: 26 ธันวาคม 2026 · ผู้พัฒนา: sectormaiiz · ติดต่อ: <a href="mailto:sector.maiiz@gmail.com">sector.maiiz@gmail.com</a></p>
 
   <h2>1. ข้อมูลที่เกมเก็บ</h2>
   <p>เกมต้องสมัครบัญชีผู้เล่นก่อนเล่น บัญชีให้บริการโดย <b>Google Firebase Authentication</b> ซึ่งเก็บข้อมูลต่อไปนี้</p>
@@ -27,7 +27,8 @@
     <li><b>ความคืบหน้าในเกม</b> (เงินในเกม ด่าน ไอเทม ชื่อตัวละครและชื่อร้านที่คุณตั้ง ฯลฯ) ถูกบันทึกไว้ในเครื่องของคุณ และเมื่อเข้าสู่ระบบแล้วจะส่งสำเนาไปเก็บที่ <b>Google Cloud Firestore</b> ผูกกับรหัสผู้ใช้ เพื่อให้เล่นต่อในเครื่องอื่นได้ (เซฟคลาวด์) ผู้เล่นคนอื่นอ่านเซฟของคุณไม่ได้ ส่วน<b>รูปโปรไฟล์ที่คุณเลือกจากเครื่องไม่ถูกส่งออกไป</b></li>
     <li><b>ประวัติการซื้อ</b>: ถ้าคุณซื้อเพชรหรือแพ็กในเกม รหัสการซื้อจาก Google Play และยอดเติมในเกมจะอยู่ในเซฟนี้ด้วย เพื่อไม่ให้ของหายหรือได้ซ้ำ เราไม่ได้รับเลขบัตรหรือข้อมูลการชำระเงินของคุณ</li>
     <li>ข้อความที่พิมพ์ในแชทในเกม เป็นการคุยกับตัวละครผู้ช่วยในเกม อยู่ในเครื่องของคุณ ไม่ได้ส่งออกไป</li>
-    <li><b>คะแนนในหน้าจัดอันดับ</b>: เมื่อเข้าสู่ระบบแล้ว เกมจะส่ง <b>ชื่อร้านที่คุณตั้ง ไอคอนรถ ด่านสูงสุด ยอดส่ง เงินสะสม และเลเวล</b> ไปเก็บที่ <b>Google Cloud Firestore</b> ผูกกับรหัสผู้ใช้ เพื่อแสดงในหน้าจัดอันดับ <b>ผู้เล่นคนอื่นจะเห็นชื่อร้านและคะแนนเหล่านี้</b> (ไม่เห็นอีเมล) ถ้ายังไม่ได้เข้าสู่ระบบหรือไม่มีอินเทอร์เน็ต หน้าจัดอันดับจะแสดงผู้เล่นตัวอย่าง (บอท) ที่สร้างขึ้นในเครื่อง</li>
+    <li><b>คะแนนในหน้าจัดอันดับ</b>: เมื่อเข้าสู่ระบบแล้ว เกมจะส่ง <b>ชื่อร้านที่คุณตั้ง ไอคอนรถ ด่านสูงสุด ยอดส่ง เงินสะสม เลเวล และหน้าตาตัวละครในเกม (ชุดที่แต่ง ปีก และรูปโปรไฟล์แบบสำเร็จรูปที่เลือก)</b> ไปเก็บที่ <b>Google Cloud Firestore</b> ผูกกับรหัสผู้ใช้ เพื่อแสดงในหน้าจัดอันดับ <b>ผู้เล่นคนอื่นจะเห็นชื่อร้าน คะแนน และหน้าตาตัวละครเหล่านี้</b> (ไม่เห็นอีเมล) ถ้ายังไม่ได้เข้าสู่ระบบหรือไม่มีอินเทอร์เน็ต หน้าจัดอันดับจะแสดงผู้เล่นตัวอย่าง (บอท) ที่สร้างขึ้นในเครื่อง</li>
+    <li><b>ข้อมูลการแข่งส่งแก๊ส (PvP)</b>: เฉพาะเมื่อคุณเข้าสู่ระบบและลงแข่ง เกมจะส่ง <b>ชื่อร้าน หน้าตาตัวละครในเกม เลเวล ค่าพลัง จำนวนถ้วยและฤดูกาล และผลการเล่นของการแข่งไม่เกิน 3 รอบล่าสุด</b> (สนามที่แข่ง ส่งแก๊สแต่ละบ้านได้จังหวะไหน และกระโดดพ้นสิ่งกีดขวางหรือไม่) ไปเก็บที่ <b>Google Cloud Firestore</b> ผูกกับรหัสผู้ใช้ เพื่อจัดอันดับ หาคู่แข่ง และสร้าง "ตัวเงา" ของคุณให้ผู้เล่นคนอื่นแข่งด้วย แม้คุณไม่ได้เปิดเกมอยู่ <b>ผู้เล่นคนอื่นจะเห็นชื่อร้าน หน้าตาตัวละคร เลเวล ค่าพลัง ถ้วย และการวิ่งของตัวเงา</b> (ไม่เห็นอีเมล) รอบใหม่จะแทนที่รอบเก่า ถ้าไม่ต้องการให้มีตัวเงา ให้ไม่ลงแข่ง PvP</li>
   </ul>
 
   <h2>2. โฆษณา (Google AdMob)</h2>
@@ -40,10 +41,10 @@
   <p>ข้อมูลนี้ใช้เพื่อแสดงโฆษณา วัดผลโฆษณา และป้องกันการโกง Google เป็นผู้ประมวลผลตาม <a href="https://policies.google.com/privacy">นโยบายความเป็นส่วนตัวของ Google</a> และ <a href="https://policies.google.com/technologies/ads">วิธีที่ Google ใช้ข้อมูลในโฆษณา</a> คุณรีเซ็ตหรือปิดการใช้รหัสโฆษณาได้ในการตั้งค่า Android (การตั้งค่า → Google → โฆษณา)</p>
 
   <h2>3. การแชร์ข้อมูล</h2>
-  <p>เราไม่ขายข้อมูลของคุณ ข้อมูลที่ส่งออกจากเครื่องมีเพียงข้อมูลบัญชี เซฟเกม และคะแนนในหน้าจัดอันดับที่ Google Firebase เก็บตามข้อ 1 และข้อมูลสำหรับโฆษณาที่ Google เก็บตามข้อ 2 (ข้อมูลถูกส่งแบบเข้ารหัส)</p>
+  <p>เราไม่ขายข้อมูลของคุณ ข้อมูลที่ส่งออกจากเครื่องมีเพียงข้อมูลบัญชี เซฟเกม คะแนนในหน้าจัดอันดับ และข้อมูลการแข่ง PvP ที่ Google Firebase เก็บตามข้อ 1 และข้อมูลสำหรับโฆษณาที่ Google เก็บตามข้อ 2 (ข้อมูลถูกส่งแบบเข้ารหัส)</p>
 
   <h2>4. การลบข้อมูล</h2>
-  <p><b>ลบบัญชีในเกม:</b> เมนู 👤 บัญชี → 🗑️ ลบบัญชี → ใส่รหัสผ่าน บัญชี เซฟคลาวด์ คะแนนในหน้าจัดอันดับ และข้อมูลในเกมของไอดีนั้นในเครื่องจะถูกลบทันที ไม่เก็บไว้ต่อ</p>
+  <p><b>ลบบัญชีในเกม:</b> เมนู 👤 บัญชี → 🗑️ ลบบัญชี → ใส่รหัสผ่าน บัญชี เซฟคลาวด์ คะแนนในหน้าจัดอันดับ ข้อมูลการแข่ง PvP และตัวเงา และข้อมูลในเกมของไอดีนั้นในเครื่องจะถูกลบทันที ไม่เก็บไว้ต่อ</p>
   <p><b>เข้าเกมไม่ได้:</b> ขอลบบัญชีได้ที่ <a href="https://sectormaiiz-sys.github.io/gas-tycoon-privacy/delete-account.html">หน้าขอลบบัญชี</a> หรืออีเมลถึงเราจากอีเมลที่ใช้สมัคร เราจะลบภายใน 30 วัน</p>
   <p>การถอนการติดตั้งเกมหรือล้างข้อมูลแอปจะลบเฉพาะข้อมูลในเครื่อง เซฟคลาวด์จะยังอยู่จนกว่าจะลบบัญชี</p>
 
@@ -59,7 +60,7 @@
   <hr>
 
   <h1>Privacy Policy — "Gas Tycoon" (เถ้าแก่แก๊ส)</h1>
-  <p class="muted">Effective: December 24, 2026 · Developer: sectormaiiz · Contact: <a href="mailto:sector.maiiz@gmail.com">sector.maiiz@gmail.com</a></p>
+  <p class="muted">Effective: December 26, 2026 · Developer: sectormaiiz · Contact: <a href="mailto:sector.maiiz@gmail.com">sector.maiiz@gmail.com</a></p>
   <h2>1. Information we collect</h2>
   <p>A player account is required to play. Accounts are provided by <b>Google Firebase Authentication</b>, which stores:</p>
   <ul>
@@ -73,15 +74,16 @@
     <li>Game progress (in-game money, stages, items, the character and shop names you choose) is stored on your device and, once you are signed in, a copy is stored in <b>Google Cloud Firestore</b> under your user ID so you can continue on another device (cloud save). Other players cannot read your save. A <b>profile picture you pick from your device is not uploaded</b>.</li>
     <li><b>Purchase history</b>: if you buy gems or packs, the Google Play purchase tokens and in-game top-up totals are part of this save, so items are not lost or granted twice. We never receive your card or payment details.</li>
     <li>Messages typed in the in-game chat are answered by in-game helper characters and stay on your device.</li>
-    <li><b>Leaderboard scores</b>: once you are signed in, your shop name, vehicle icon, highest stage, deliveries, total earnings and level are stored in Google Cloud Firestore under your user ID and are <b>visible to other players</b> (your email is not). When you are signed out or offline, sample (bot) players generated on your device are shown instead.</li>
+    <li><b>Leaderboard scores</b>: once you are signed in, your shop name, vehicle icon, highest stage, deliveries, total earnings, level and in-game character look (outfit, wings and the built-in profile picture you choose) are stored in Google Cloud Firestore under your user ID and are <b>visible to other players</b> (your email is not). When you are signed out or offline, sample (bot) players generated on your device are shown instead.</li>
+    <li><b>Delivery race (PvP) data</b>: only when you are signed in and enter a race, your shop name, in-game character look, level, power, trophies and season, and your play results from up to the 3 most recent races (the track, the timing of each delivery and whether each obstacle was cleared) are stored in Google Cloud Firestore under your user ID. They are used for the ranking, for matching opponents and to create a "ghost" of you that other players can race against, even when you are not playing. <b>Other players can see</b> your shop name, character look, level, power, trophies and your ghost's run (your email is not visible). Newer races replace older ones. If you do not want a ghost, do not enter PvP races.</li>
   </ul>
   <h2>2. Ads (Google AdMob)</h2>
   <p>The game shows optional rewarded ads that you choose to watch, provided by Google AdMob. When ads are shown, Google may collect and use: the device advertising ID; device and network information (model, language, IP address, approximate location from IP); ad interactions (views, taps) and ad diagnostics.</p>
   <p>This is used to serve and measure ads and to prevent fraud, under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and <a href="https://policies.google.com/technologies/ads">how Google uses information from ads</a>. You can reset or opt out of the advertising ID in Android settings (Settings → Google → Ads).</p>
   <h2>3. Sharing</h2>
-  <p>We do not sell your data. The only data leaving your device is the account data, game save and leaderboard scores stored by Google Firebase (section 1) and the ad data collected by Google (section 2), sent encrypted.</p>
+  <p>We do not sell your data. The only data leaving your device is the account data, game save, leaderboard scores and PvP race data stored by Google Firebase (section 1) and the ad data collected by Google (section 2), sent encrypted.</p>
   <h2>4. Deleting your data</h2>
-  <p><b>In the game:</b> Account menu (👤 บัญชี) → Delete account (🗑️ ลบบัญชี) → enter your password. Your account, cloud save, leaderboard scores and that account's game data on the device are deleted immediately; nothing is kept.</p>
+  <p><b>In the game:</b> Account menu (👤 บัญชี) → Delete account (🗑️ ลบบัญชี) → enter your password. Your account, cloud save, leaderboard scores, PvP race data and ghost, and that account's game data on the device are deleted immediately; nothing is kept.</p>
   <p><b>If you cannot open the game:</b> use the <a href="https://sectormaiiz-sys.github.io/gas-tycoon-privacy/delete-account.html">account deletion page</a> or email us from the address you signed up with; we delete it within 30 days.</p>
   <p>Uninstalling the game or clearing the app's data removes only the data on the device; the cloud save is kept until you delete your account.</p>
   <h2>5. Children</h2>
